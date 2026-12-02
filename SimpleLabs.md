@@ -210,7 +210,8 @@ set(gca, 'yticklabel', ...
 grid on;
 ```
 ### Result
-!{https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Yagi.png}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Yagi.png)
+![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Yagi.png)
+
 ---
 
 
