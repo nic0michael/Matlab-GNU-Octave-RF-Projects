@@ -55,7 +55,7 @@ set(gca, 'YTick', -1.0:0.2:1.0);
 ```
 
 ### Result
-![https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Oscilloscope.png](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Oscilloscope.png)
+![https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Oscilloscope.png}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Oscilloscope.png)
 
 ---
 
@@ -141,7 +141,7 @@ xlim([100 100000]);
 ```
 
 ### Result
-![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/AF_Amplifier.png)
+!{}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/AF_Amplifier.png)
 ---
 
 # **7. Experiment 5 – Yagi Antenna Azimuth Polar Pattern**
@@ -209,7 +209,7 @@ set(gca, 'yticklabel', ...
 grid on;
 ```
 ### Result
-![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Yagi.png)
+!{https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Yagi.png}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Yagi.png)
 ---
 
 
