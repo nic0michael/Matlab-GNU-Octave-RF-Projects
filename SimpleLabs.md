@@ -55,7 +55,7 @@ set(gca, 'YTick', -1.0:0.2:1.0);
 ```
 
 ### Result
-![https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Oscilloscope.png}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Oscilloscope.png)
+![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/Oscilloscope.png)
 
 ---
 
