@@ -1,11 +1,11 @@
-# Simple Labs using Matlab or GNU Octave
+# Simple Labs using MATLAB or GNU Octave
 ## Our goal 
-Is to use these tools to take our Antenna, AF Amplifier, RF Filter (Common mode choke) measurements and display in a suitable Graph (or Pollar Plot)
+Is to use these tools to take our Antenna, AF Amplifier, and RF Filter (common-mode choke) measurements and display them in a suitable Graph (or Pollar Plot)
 
 ## Assumptions
 1. You have installed the required software as per **[readme.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/README.md)**
-2. Detailed descrpitions for these Labs are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)**
-3. We will only use selected labs here more are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)** \
+2. Detailed descriptions for these Labs are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)**
+3. We will only use selected labs here; more are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)** \
 The numbers will be for those labs
 
 What you will do is make real measurements and replace the values with what you measure. 
@@ -15,7 +15,7 @@ What you will do is make real measurements and replace the values with what you 
 ### Objective
 Display an electrical waveform using 50 voltage measurements, simulating the appearance of an oscilloscope.
 
-**Paste this in the command window:**
+**Paste this in the command window and press Enter:**
 
 ```matlab
 % Experiment 1 - Oscilloscope Waveform
@@ -70,7 +70,7 @@ The signal generator will sweep from 100 Hz to 100 kHz. The input voltage will r
 
 GNU Octave will display the results as a frequency spectrum.
 
-**Paste this in the command window:**
+**Paste this in the command window and press Enter:**
 
 ```matlab
 % Experiment 4 - Amplifier Frequency Response
@@ -159,7 +159,7 @@ The following example contains 24 sample measurements. These are illustrative va
 
 The strongest measurement is normalised to 0 dB.
 
-**Paste this in the command window:**
+**Paste this in the command window and press Enter:**
 
 ```matlab
 % Experiment 6 - Yagi Antenna Azimuth Polar Pattern
