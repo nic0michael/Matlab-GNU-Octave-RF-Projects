@@ -141,7 +141,8 @@ xlim([100 100000]);
 ```
 
 ### Result
-!{}(https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/AF_Amplifier.png)
+![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/pictures/AF_Amplifier.png)
+
 ---
 
 # **7. Experiment 5 – Yagi Antenna Azimuth Polar Pattern**
