@@ -3,9 +3,9 @@
 Is to use these tools to take our Antenna, AF Amplifier, RF Filter (Common mode choke) measurements and display in a suitable Graph (or Pollar Plot)
 
 ## Assumptions
-1. You have installed the required software as per **[x](x)**
-2. Detailed descrpitions for these Labs are provided in **[y](y)**
-3. We will only use selected labs here more are provided in **[y](y)** \
+1. You have installed the required software as per **[readme](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/README.md)**
+2. Detailed descrpitions for these Labs are provided in **[octave](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)**
+3. We will only use selected labs here more are provided in **[octave](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)** \
 The numbers will be for those labs
 
 What you will do is make real measurements and replace the values with what you measure. 
@@ -55,6 +55,7 @@ set(gca, 'YTick', -1.0:0.2:1.0);
 ```
 
 ### Result
+![https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Oscilloscope.png](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Oscilloscope.png)
 
 ---
 
@@ -140,7 +141,7 @@ xlim([100 100000]);
 ```
 
 ### Result
-
+![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/AF_Amplifier.png)
 ---
 
 # **7. Experiment 5 – Yagi Antenna Azimuth Polar Pattern**
@@ -208,7 +209,7 @@ set(gca, 'yticklabel', ...
 grid on;
 ```
 ### Result
-
+![](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Yagi.png)
 ---
 
 
