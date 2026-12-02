@@ -3,9 +3,9 @@
 Is to use these tools to take our Antenna, AF Amplifier, RF Filter (Common mode choke) measurements and display in a suitable Graph (or Pollar Plot)
 
 ## Assumptions
-1. You have installed the required software as per **[readme](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/README.md)**
-2. Detailed descrpitions for these Labs are provided in **[octave](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)**
-3. We will only use selected labs here more are provided in **[octave](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)** \
+1. You have installed the required software as per **[readme.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/README.md)**
+2. Detailed descrpitions for these Labs are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)**
+3. We will only use selected labs here more are provided in **[octave.md](https://github.com/nic0michael/Matlab-GNU-Octave-RF-Projects/blob/master/Octave.md)** \
 The numbers will be for those labs
 
 What you will do is make real measurements and replace the values with what you measure. 
